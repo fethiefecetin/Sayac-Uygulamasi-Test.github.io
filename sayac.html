@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Sayaç</title>
+	<style>
+		body {
+			font font-family: Arial, sans-serif;
+			text-align: center;
+			padding: 50px;
+			background color: #f0f0f0;
+
+		}
+
+		.sayac-container {
+			background: white;
+			padding: 30px;
+			border-radius: 10px;
+			box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+			max-width: 300px;
+			margin: 0 auto;
+		}
+
+		#sayac {
+			font-size: 18px;
+			padding: 10px 20px;
+			margin: 5px;
+			border: none;
+			border-radius: 5px;
+			cursor: pointer;
+			transition: background-color 0.3s;
+		}
+
+		.artir {
+			background-color: #4CAF50;
+			color: white;
+		}
+
+		.azalt {
+			background-color: #4CAF50;
+			color: white;
+		}
+
+		.sifirla {
+			background-color: #2196F3;
+			color: white;
+		}
+
+		button:hover {
+			opacity: 0.8;
+		}
+	</style>
+</head>
+<body>
+    <div class="sayac-container">
+	<h1>Sayaç Uygulaması</h1>
+	<div id="sayac">0</div>
+
+	<button class="artir" onclick="artir()">+ Artır</button>
+	<button class="azalt" onclick="azalt()">- Azalt</button>
+	<button class="sifirla" onclick="sifirla()">🔄 Sıfırla</button>
+    </div>
+
+    <script>
+    	let sayac = 0;
+
+    	function artir() {
+    		sayac++;
+    		guncelle();
+    	}
+
+    	function azalt() {
+    		sayac--;
+    		guncelle();
+    	}
+    	function sifirla() {
+    		sayac = 0;
+    		guncelle();
+    	}
+
+    	function guncelle() {
+    		document.getElementById('sayac').textContent = sayac;
+    	}
+    </script>
+</body>
+</html>
